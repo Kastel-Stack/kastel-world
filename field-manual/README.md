@@ -61,6 +61,9 @@ It explains technologies and practices shown in Kastel stories without pretendin
 - vehicle tracking;
 - field communications.
 
+### Financial agency
+- [Kastel Capital Node](kastel-capital-node.md): protected reserves, locally governed capital research, paper validation and purpose-led surplus; experimental, not an investment product.
+
 ## Entry format
 
 Every entry should state:
