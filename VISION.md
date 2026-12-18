@@ -45,6 +45,12 @@ The point is not that one rail is pure and the other evil. Kastel characters liv
 
 > When does useful dependence become capture, and what must remain independently operable?
 
+## Kastel Capital Node
+
+Financial agency is a complementary capability alongside cognitive agency (Trident G), organisational agency (Kastel Stack) and material agency (Kastel Habitat). A Capital Node uses lawful Blue Rail economic participation and locally governed Red Rail research and reserves to widen human options and support productive assets. Essential obligations are protected independently of unproven trading returns; no community is required to trade.
+
+The [Kastel Capital Node Field Manual](field-manual/kastel-capital-node.md) distinguishes present components from the experimental MRQ Alpha research track and projected federated capabilities. The [doctrine](https://github.com/Kastel-Stack/kastel-ground-truth/blob/main/docs/kastel_capital_node.md) owns the governance principles.
+
 ## Positive civilisation
 
 Kastel should not become dystopia tourism.
